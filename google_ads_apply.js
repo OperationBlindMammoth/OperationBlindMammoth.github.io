@@ -89,6 +89,23 @@ const AD_GROUP_CONFIGS = {
       "Precision crop health analytics and variable rate prescription maps for spray drones.",
       "Accurate NDVI vegetation index mapping for Texas growers and custom spray operators."
     ]
+  },
+  "Aerial Inspection": {
+    cpc: 4.00,
+    url: "https://densmoredroneservices.com/inspection",
+    headlines: [
+      "Commercial Drone Inspection",
+      "Aerial Roof & Tower Surveys",
+      "Infrastructure Drone Audits",
+      "Greater Houston & SE Texas",
+      "Densmore Drone Services",
+      "FAA Part 107 Certified",
+      "Fast 24-Hr Photo Delivery"
+    ],
+    descriptions: [
+      "Safe, fast aerial drone inspections for commercial roofs, towers, powerlines, and sites.",
+      "High-resolution 20MP+ imagery and GPS-tagged PDF reports across Houston and SE Texas."
+    ]
   }
 };
 

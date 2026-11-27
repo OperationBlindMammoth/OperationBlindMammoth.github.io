@@ -102,6 +102,13 @@ reviews
 manual
 firmware
 unboxing
+# Legal Land Surveying / Boundary Surveys (We do remote sensing, not PLS-sealed boundary surveys)
+"alta survey"
+"boundary survey"
+"property line survey"
+"land surveyor"
+"land surveyors"
+
 # Public GIS Data & Free Downloads
 usgs
 tnris

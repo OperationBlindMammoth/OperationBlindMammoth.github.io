@@ -6,7 +6,7 @@
 # AD_GROUP: General LiDAR
 # Destination: https://densmoredroneservices.com/lidar
 # ========================================================
-# Proven High-Performing & Commercial Phrase Matches
+# Proven High-Performing & Commercial LiDAR Phrase Matches
 "drone surveying"
 "drone mapping"
 "drone lidar services"
@@ -16,16 +16,7 @@
 "lidar aerial mapping"
 "uav lidar mapping"
 "drone survey and mapping"
-"lidar roof inspection"
-"drone roof survey"
-"commercial roof drone survey"
-"3d roof modeling drone"
-"drone aerial imaging"
-"drone orthomosaic mapping"
-"aerial site documentation drone"
-"drone orthomosaic"
 "lidar gis mapping"
-"infrastructure inspection drone"
 "lidar imagery"
 
 # High-Intent Volume Additions (Phrase Match)
@@ -33,8 +24,6 @@
 "aerial survey"
 "aerial surveying"
 "aerial mapping"
-"drone land survey"
-"drone land surveying"
 "topographic drone survey"
 "drone topo"
 "drone topography survey"
@@ -42,15 +31,12 @@
 "drone elevation survey"
 "commercial drone surveying"
 "drone survey company"
-"drone surveyor"
 "drone mapping services"
 "aerial mapping services"
 "lidar drone services"
 "houston drone survey"
 "texas drone survey"
 "drone survey cost"
-"boundary drone survey"
-"alta survey drone"
 "gis drone mapping"
 
 # High-Intent Broad Match (Filtered safely by negatives.txt)
@@ -63,7 +49,11 @@ commercial drone survey company
 # AD_GROUP: Construction Earthwork
 # Destination: https://densmoredroneservices.com/photogrammetry
 # ========================================================
-# Core Earthwork & Civil Photogrammetry (Phrase Match)
+# Core Earthwork, Orthomosaics & Civil Photogrammetry (Phrase Match)
+"drone orthomosaic"
+"drone orthomosaic mapping"
+"drone aerial imaging"
+"aerial site documentation drone"
 "drone earthwork"
 "drone cut and fill"
 "drone stockpile measurement"
@@ -167,4 +157,18 @@ aerial thermography inspection
 multispectral drone mapping
 ndvi crop health drone
 precision ag drone mapping
+
+# ========================================================
+# AD_GROUP: Aerial Inspection
+# Destination: https://densmoredroneservices.com/inspection
+# ========================================================
+# Commercial Roof, Tower & Infrastructure Visual Inspection (Phrase Match)
+"infrastructure inspection drone"
+"drone roof survey"
+"commercial roof drone survey"
+"3d roof modeling drone"
+"lidar roof inspection"
+"commercial drone inspection"
+"tower inspection drone"
+"aerial inspection services"
 
