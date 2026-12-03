@@ -589,8 +589,7 @@
     });
     document.querySelectorAll('a[href^="tel:"]').forEach(function(el) { el.addEventListener('click', function() { if (typeof gtag === 'function') gtag('event', 'contact_call_click', { event_category: 'Direct Contact', event_label: 'thermal' }); }); });
     document.querySelectorAll('a[href^="mailto:"]').forEach(function(el) { el.addEventListener('click', function() { if (typeof gtag === 'function') gtag('event', 'contact_email_click', { event_category: 'Direct Contact', event_label: 'thermal' }); }); });
-    var thermalForm = document.getElementById('thermal-quote-form');
-    if (thermalForm) { thermalForm.addEventListener('submit', function() { if (typeof gtag === 'function') gtag('event', 'conversion_event_submit_lead_form', { event_label: 'thermal' }); }); }
 </script>
+<script src="/forms.js"></script>
 </body>
 </html>

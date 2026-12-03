@@ -454,7 +454,7 @@
     document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(this.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});if(mobileNavDrawer&&mobileNavDrawer.classList.contains('open'))mobileNavDrawer.classList.remove('open');}});});
     document.querySelectorAll('a[href^="tel:"]').forEach(function(el){el.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','contact_call_click',{event_category:'Direct Contact',event_label:'photogrammetry'});});});
     document.querySelectorAll('a[href^="mailto:"]').forEach(function(el){el.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','contact_email_click',{event_category:'Direct Contact',event_label:'photogrammetry'});});});
-    var f=document.getElementById('photo-quote-form');if(f){f.addEventListener('submit',function(){if(typeof gtag==='function')gtag('event','conversion_event_submit_lead_form',{event_label:'photogrammetry'});});}
 </script>
+<script src="/forms.js"></script>
 </body>
 </html>

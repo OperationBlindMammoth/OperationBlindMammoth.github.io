@@ -1334,14 +1334,9 @@
         });
     });
 
-    // Form conversion tracking
-    var homeForm = document.getElementById('home-quote-form');
-    if (homeForm) {
-        homeForm.addEventListener('submit', function() {
-            if (typeof gtag === 'function') gtag('event', 'conversion_event_submit_lead_form');
-        });
-    }
+    // Form submission & conversion tracking handled seamlessly by /forms.js
 </script>
+<script src="/forms.js"></script>
 
 </body>
 </html>
